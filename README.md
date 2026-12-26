@@ -15,6 +15,10 @@
 
 ---
 
+> Built with AI coding tools, based on my own study needs.
+>
+> 由 AI 编程工具构建，源于我自己的学习需求。
+
 Stop fixing hallucinated references. **pubmed-cite** queries official NCBI PubMed E-utilities XML directly and exports **strictly verified** citations in **8 standard formats**:
 
 `APA 7` · `Harvard` · `Vancouver` · `Nature` · `BibTeX` · `RIS` · `Markdown` · `JSON`
