@@ -1,0 +1,103 @@
+<?xml version="1.0" ?>
+<!DOCTYPE PubmedArticleSet PUBLIC "-//NLM//DTD PubMedArticle, 1st January 2024//EN" "https://dtd.nlm.nih.gov/ncbi/pubmed/out/pubmed_240101.dtd">
+<PubmedArticleSet>
+  <PubmedArticle>
+    <MedlineCitation Status="MEDLINE">
+      <PMID Version="1">38123456</PMID>
+      <Article PubModel="Print">
+        <Journal>
+          <JournalIssue CitedMedium="Internet">
+            <Volume>625</Volume>
+            <Issue>7994</Issue>
+            <PubDate>
+              <Year>2024</Year>
+              <Month>Jan</Month>
+            </PubDate>
+          </JournalIssue>
+          <Title>Nature</Title>
+          <ISOAbbreviation>Nature</ISOAbbreviation>
+        </Journal>
+        <ArticleTitle>Regulation of <i>CRISPR-Cas9</i> editing &amp; repair in human cells.</ArticleTitle>
+        <Pagination>
+          <MedlinePgn>312-320</MedlinePgn>
+        </Pagination>
+        <Abstract>
+          <AbstractText Label="BACKGROUND">CRISPR-Cas9 enables targeted genome engineering.</AbstractText>
+          <AbstractText Label="RESULTS">We show improved fidelity across primary cells.</AbstractText>
+        </Abstract>
+        <AuthorList CompleteYN="Y">
+          <Author ValidYN="Y">
+            <LastName>Doudna</LastName>
+            <ForeName>Jennifer A</ForeName>
+            <Initials>JA</Initials>
+          </Author>
+          <Author ValidYN="Y">
+            <LastName>Charpentier</LastName>
+            <ForeName>Emmanuelle</ForeName>
+            <Initials>E</Initials>
+          </Author>
+          <Author ValidYN="Y">
+            <CollectiveName>Genome Editing Consortium</CollectiveName>
+          </Author>
+        </AuthorList>
+        <PublicationTypeList>
+          <PublicationType>Journal Article</PublicationType>
+          <PublicationType>Review</PublicationType>
+        </PublicationTypeList>
+      </Article>
+      <MedlineJournalInfo>
+        <MedlineTA>Nature</MedlineTA>
+      </MedlineJournalInfo>
+      <KeywordList>
+        <Keyword>CRISPR</Keyword>
+        <Keyword>DNA repair</Keyword>
+      </KeywordList>
+    </MedlineCitation>
+    <PubmedData>
+      <ArticleIdList>
+        <ArticleId IdType="pubmed">38123456</ArticleId>
+        <ArticleId IdType="doi">10.1038/s41586-024-00001-x</ArticleId>
+        <ArticleId IdType="pmc">PMC10800001</ArticleId>
+      </ArticleIdList>
+    </PubmedData>
+  </PubmedArticle>
+
+  <PubmedArticle>
+    <MedlineCitation Status="Publisher">
+      <PMID Version="1">39999999</PMID>
+      <Article PubModel="Electronic">
+        <Journal>
+          <JournalIssue CitedMedium="Internet">
+            <Volume>15</Volume>
+            <PubDate>
+              <MedlineDate>2025 Spring</MedlineDate>
+            </PubDate>
+          </JournalIssue>
+          <Title>Nature Communications</Title>
+          <ISOAbbreviation>Nat Commun</ISOAbbreviation>
+        </Journal>
+        <ArticleTitle>Enzyme kinetics under crowding conditions.</ArticleTitle>
+        <ELocationID EIdType="pii" ValidYN="Y">e12345</ELocationID>
+        <ELocationID EIdType="doi" ValidYN="Y">10.1038/s41467-025-12345-z</ELocationID>
+        <AuthorList CompleteYN="Y">
+          <Author ValidYN="Y">
+            <LastName>Smith</LastName>
+            <ForeName>Alice B</ForeName>
+            <Initials>AB</Initials>
+          </Author>
+        </AuthorList>
+        <PublicationTypeList>
+          <PublicationType>Journal Article</PublicationType>
+        </PublicationTypeList>
+      </Article>
+      <MedlineJournalInfo>
+        <MedlineTA>Nat Commun</MedlineTA>
+      </MedlineJournalInfo>
+    </MedlineCitation>
+    <PubmedData>
+      <ArticleIdList>
+        <ArticleId IdType="pubmed">39999999</ArticleId>
+      </ArticleIdList>
+    </PubmedData>
+  </PubmedArticle>
+</PubmedArticleSet>
