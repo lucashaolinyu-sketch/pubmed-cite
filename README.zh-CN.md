@@ -10,6 +10,8 @@
 
 ---
 
+> 由 AI 编程工具构建，源于我自己的学习需求。
+
 直接调用 NCBI PubMed 官方 E-utilities XML 接口，**零幻觉、零第三方运行时依赖**，一键导出 **8 种标准引用格式**：
 
 `APA 7` · `Harvard` · `Vancouver` · `Nature` · `BibTeX` · `RIS` · `Markdown` · `JSON`
